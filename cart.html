@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кошик — AURELIA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container navbar">
+            <a href="index.html" class="logo">AURELIA<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="catolog.html">Каталог</a></li>
+                <li><a href="cart.html" class="active">Кошик (0)</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="section container">
+        <h1 class="section-title">Ваш кошик</h1>
+        <p class="section-subtitle">Перевірте обрані прикраси перед оформленням замовлення</p>
+
+        <div class="cart-layout">
+            <div class="cart-items"></div>
+
+            <div class="cart-summary">
+                <h3>Разом</h3>
+                <div class="summary-row">
+                    <span>Товари (0 шт.)</span>
+                    <span>0 ₴</span>
+                </div>
+                <div class="summary-row">
+                    <span>Доставка спецзв'язком</span>
+                    <span>Безкоштовно</span>
+                </div>
+                <div class="summary-total">
+                    <span>До сплати:</span>
+                    <span>0 ₴</span>
+                </div>
+
+                <form class="checkout-form" action="#">
+                    <input type="text" placeholder="Ваше ім'я та прізвище" required>
+                    <input type="tel" placeholder="Номер телефону" required>
+                    <input type="text" placeholder="Місто та відділення пошти" required>
+                    <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Оформити замовлення</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <a href="index.html" class="logo">AURELIA<span>.</span></a>
+            <p>© 2026 Ювелірний дім AURELIA. Всі права захищено.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>>
